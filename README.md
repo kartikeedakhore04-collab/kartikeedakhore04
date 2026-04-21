@@ -1,5 +1,6 @@
 #  About Me:
 Hi, I'm Kartikee Dakhore<br>🎓 MBA (Business Analytics)<br> | 📊 Aspiring Business Analyst |<br><br>🚀 About Me<br>🎓 MBA student specializing in Business Analytics<br>📊 Passionate about data analysis, dashboards & storytelling<br>📈 Working with  real-world portfolio projects <br>🌱 Power BI | Advanced Excel | Python for Analytics
+Linkedin: https://www.linkedin.com/in/kartikee-dakhore-56851b330
 
 
 ## 🌐 Socials:
